@@ -38,6 +38,10 @@ The fork adds `SighashRules::UNIFIED`. Signing opts in via the `SIGHASH_UNIFIED`
 `SIGHASH_ALL` signatures remain valid on this chain, so spending coinbase rewards
 via a normal PSBT flow works without unified sighash.
 
+The node's built-in wallet opts in by default. Start it with `-walletoldsigs`
+only if you must interoperate with a signer that does not know the fork: legacy
+signatures carry no replay protection.
+
 > **Replay caution:** a legacy signature over a UTXO that predates the fork
 > (< height 961640) could be replayed on the SHA-256d chain. Never mix pre-fork
 > and post-fork inputs in one transaction.

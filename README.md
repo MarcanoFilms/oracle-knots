@@ -94,7 +94,10 @@ Launch everything:
 5. **Native Prometheus exporter** (`-prometheusport`, default 9332), bound to
    loopback unless you widen it with `-prometheusbind`. The endpoint is
    unauthenticated, so it is not exposed to your network by default.
-6. **Resource-aware defaults** and a **branded `OracleKnots` P2P user agent**.
+6. **User agent privacy** — `-uaprivacy`, on by default on mainnet, shows peers on
+   public networks a generic Knots user agent; only Tor and I2P peers see the
+   branded `OracleKnots` one.
+7. **Resource-aware defaults.**
 
 See **[OPERATOR_TOOLS.md](OPERATOR_TOOLS.md)** for the operator RPCs.
 
