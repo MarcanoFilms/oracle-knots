@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Oracle Knots Control Center apuntado a la cadena BLAKE2b.
 #
-# Este repo YA es el fork BLAKE2b unificado (Knots 29.4.1 + Oracle overlay).
+# Este repo YA es el fork BLAKE2b unificado (Knots 29.5.1 + Oracle overlay).
 # Compilalo con ./build.sh y la GUI usara build/bin automaticamente. Estas
 # variables solo hacen falta para apuntar a un build/datadir distintos:
 #
@@ -24,7 +24,7 @@ export ORACLE_NODE_DATADIR="${ORACLE_NODE_DATADIR:-$HOME/.bitcoin}"
 
 if [ ! -x "$ORACLE_BITCOIN_BIN/bitcoin-cli" ]; then
     echo "Error: no encuentro bitcoin-cli en $ORACLE_BITCOIN_BIN" >&2
-    echo "Compila con: cmake --build build-wallet -j10" >&2
+    echo "Compila con: ./build.sh" >&2
     exit 1
 fi
 
